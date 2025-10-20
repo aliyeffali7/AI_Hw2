@@ -1,0 +1,61 @@
+# --- Python build & cache ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyw
+*$py.class
+
+# --- Virtual environments ---
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- IDE / Editor configs ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs / temporary files ---
+*.log
+*.tmp
+*.bak
+*.swp
+
+# --- Python packaging (if later used) ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Unit test / coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Notebooks / cache ---
+.ipynb_checkpoints/
+
+# --- Custom / local data ---
+*.csv
+*.xlsx
+*.zip
+*.tar
+*.gz
+
+# --- Output or result files ---
+result_*.txt
+output_*.txt
+SOLUTION.txt
+
+# --- Optional: ignore any test data sets ---
+test_*.txt
